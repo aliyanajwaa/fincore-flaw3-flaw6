@@ -1,0 +1,19 @@
+{
+  "name": "fincore-p2p-flaw3-flaw6",
+  "version": "1.0.0",
+  "description": "FinCore P2P Payment Gateway - Flaw 3 & Flaw 6",
+  "main": "src/vulnerable-server.js",
+  "scripts": {
+    "start:vuln": "node src/vulnerable-server.js",
+    "start:secure": "node src/secure-server.js",
+    "demo:flaw3": "node demo/attack-flaw3.js",
+    "demo:flaw3:secure": "node demo/attack-flaw3.js --secure",
+    "demo:flaw6": "node demo/attack-flaw6.js",
+    "demo:flaw6:secure": "node demo/attack-flaw6.js --secure"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.7"
+  }
+}
